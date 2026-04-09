@@ -14,5 +14,5 @@ app.use('/api/order', orderRoutes);
 
 // Wake up server and listen on specified port
 app.listen(PORT, () => {
-console.log(`Servidor corriendo en http://localhost:${PORT}`);
+console.log(`Server running on http://localhost:${PORT}`);
 });
