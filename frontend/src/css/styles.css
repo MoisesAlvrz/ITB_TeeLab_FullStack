@@ -13,7 +13,7 @@ body {
 }
 
 body>* {
-    padding: 0.5rem 2rem;
+    padding: 0.5rem 10%;
 }
 
 body>header {
@@ -27,7 +27,7 @@ body>header {
 body>main {
   flex: 1;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   background-color: #f5f5f5;
 }
 
@@ -60,5 +60,38 @@ button:hover {
 
 img {
     height: auto;
-    width: 1.8rem;
+    width: 100%;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    border: solid green 1px;
+
+    padding: 2px;
+}
+
+.filterBar {
+    min-height: 2rem;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+
+    border: solid red 1px;
+    padding: 2px;
+}
+
+.productsViewer{
+    border: solid orange 1px;
+    padding: 2px;
+    min-height: 5rem;
+}
+
+article {
+    border-radius: 10px;
+    border: solid 1px black;
+    min-width: 15rem;
+    width: 20%;
+    min-height: 20rem;
 }
