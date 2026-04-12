@@ -58,8 +58,8 @@ export function getAll(query = {}) {
 
     // Include pagination
     if (query.page) {
-        const requestedLimit = parseInt(query.limit) || 5;      // Allow users to choose how many items to request, otherwise set to 5.
-        const maxLimit = 20;                                    // Set max for returned items.
+        const requestedLimit = parseInt(query.limit) || 8;      // Allow users to choose how many items to request, otherwise set to 5.
+        const maxLimit = 30;                                    // Set max for returned items.
         const limit = Math.min(requestedLimit, maxLimit);       // Compare both numbers and pick smaller. 
 
         const page = parseInt(query.page) || 1;

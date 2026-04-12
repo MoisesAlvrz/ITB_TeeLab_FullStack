@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeeLab - Order Ticket</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">← Back to Shop</a>
+        </nav>
+        <h2>Order Confirmation</h2>
+    </header>
+
+    <main>
+        <div class="ticket-box">
+            <h1 style="text-align: center; margin-bottom: 20px;">Purchase Successful!</h1>
+            <p><strong>Order ID:</strong> <span id="ticketId"></span></p>
+            <p><strong>Date:</strong> <span id="ticketDate"></span></p>
+            <p><strong>Status:</strong> <span id="ticketStatus"></span></p>
+            
+            <h3 style="margin-top: 20px;">Items Purchased:</h3>
+            <ul id="ticketItems"></ul>
+            
+            <h2 style="text-align: right;">Total Paid: <span id="ticketTotal"></span></h2>
+        </div>
+    </main>
+
+    <script src="src/js/ticket.js"></script>
+</body>
+</html>

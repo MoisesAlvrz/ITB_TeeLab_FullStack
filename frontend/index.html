@@ -3,50 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TeeLab Website</title>
-
-    <!-- Link to CSS files -->
-     <link rel="stylesheet" href="src/css/styles.css">
-
+    <title>TeeLab - Catalog</title>
+    <link rel="stylesheet" href="src/css/styles.css">
 </head>
 <body>
     <header>
         <nav>
-
+            <h2>TeeLab</h2>
         </nav>
-        <button>
-        <img src="src/images/shopping_cart_icon.png" alt="">
-        </button>
+        <a href="cart.html">
+            <button id="cartButton">
+                <img src="src/images/shopping_cart_icon.png" alt="Cart">
+                <span id="cartCount">0</span>
+            </button>
+        </a>
     </header>
+
     <main>
-        <h1>TeeLab FullStack</h1>
-        <section id="tshirtsSection" class="displaySection">
-            <header class="filterBar">
-                <h2>T-Shirts</h2>
-                <input type="" placeholder="search">
+        <h1>TeeLab Catalog</h1>
+        <section id="tshirtsSection">
+            <div class="filterBar">
+                <input type="text" placeholder="Search T-shirts...">
                 <button>Search</button>
                 <button>Filter</button>
-            </header>
-            <div id="tshirtsViewer" class="productsViewer">
-                <article class="productCard">
-                    <img src="../backend/uploads/products/00009mustard.png" alt="">
-                    <div class="textContainer">
-                        <p>Tshirt Title</p>
-                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo aliquam modi excepturi laboriosam dicta cupiditate, repellendus doloremque minus eum itaque assumenda quaerat quas ex odit illo. Maiores, magni? Possimus, voluptatem.</p>
-                    </div>
-                    <div class="productTags">
-                        <a href="">KL</a>
-                    </div>
+            </div>
 
-                </article>
+            <aside id="filterMenu">
+                <header>
+                    <h3>Filter & Sort</h3>
+                    <button id="closeFilterMenuButton">Close</button>
+                </header>
+                <div>
+                    <details class="filterAccordion">
+                        <summary>Size</summary>
+                        <div id="sizeOptions" class="accordionOptions"></div>
+                    </details>
+                    <details class="filterAccordion">
+                        <summary>Color</summary>
+                        <div id="colorOptions" class="accordionOptions"></div>
+                    </details>
+                    <details class="filterAccordion">
+                        <summary>Sort By</summary>
+                        <div id="sortOptions" class="accordionOptions"></div>
+                    </details>
+                </div>
+            </aside>
+
+            <div id="tshirtsViewer" class="productsViewer"></div>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <button id="viewMoreBtn">View More</button>
             </div>
         </section>
     </main>
-    <footer>
 
-    </footer>
-
-    <!-- JavaScript -->
-     <script src="src/js/index.js"></script>
+    <script src="src/js/index.js"></script>
 </body>
 </html>

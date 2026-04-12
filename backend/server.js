@@ -10,9 +10,13 @@ const PORT = 3000;                                                      // Defin
 app.use(cors());
 app.use(express.json());
 
+// Make uploads public so that images can be accessed.
+// This tells Express to serve files from the "uploads" folder at the "/uploads" URL
+app.use('/uploads', express.static('uploads'));
+
 // Define base path routes.
 app.use('/api/tshirts', tshirtRoutes);
-app.use('/api/order', orderRoutes);
+app.use('/api/orders', orderRoutes);
 
 // Wake up server and listen on specified port.
 app.listen(PORT, () => {
